@@ -35,4 +35,4 @@ Settings > Pages > Source: deploy from branch, `main`, `/ (root)`. Then check "E
 
 ## Copyright
 
-© 2023-2026 the RangerEye team, Florida Institute of Technology. All rights reserved.
+© 2024-2026 the RangerEye team, Florida Institute of Technology. All rights reserved.
